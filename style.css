@@ -1,0 +1,956 @@
+
+/* =========================
+   BRAND COLORS
+========================= */
+
+:root {
+    --cream: #FFF9EE;
+    --navy: #10143C;
+    --magenta: #C21875;
+    --gold: #F5BC32;
+}
+
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--navy);
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    position: relative;
+    text-align: center;
+    padding: 30px 20px 25px;
+    overflow: hidden;
+    border-top: 6px solid var(--navy);
+}
+
+.logo {
+    position: relative;
+    width: 280px;
+    max-width: 75%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    z-index: 2;
+}
+
+.tagline {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-top: 15px;
+}
+
+/* =========================
+   MAGNOLIA DECORATIONS
+========================= */
+
+.magnolia {
+    position: absolute;
+    width: 180px;
+    height: auto;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.magnolia.left {
+    top: -20px;
+    left: -35px;
+}
+
+.magnolia.right {
+    top: -20px;
+    right: -35px;
+    transform: scaleX(-1);
+}
+
+/* =========================
+   MAIN MENU
+========================= */
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 15px 20px 40px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    text-align: center;
+    font-weight: 800;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: var(--magenta);
+    font-size: 28px;
+    margin: 15px auto 25px;
+    max-width: 400px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background: var(--gold);
+}
+
+/* =========================
+   STICKY MENU NAVIGATION
+========================= */
+
+.menu-navigation {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 0;
+    background: var(--cream);
+    border-bottom: 2px solid var(--gold);
+}
+
+.menu-navigation button {
+    flex: 1;
+    background: var(--navy);
+    color: var(--cream);
+    border: 2px solid var(--gold);
+    border-radius: 6px;
+    padding: 13px 8px;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.menu-navigation button:hover,
+.menu-navigation button.active {
+    background: var(--magenta);
+}
+
+.menu-navigation button:focus-visible {
+    outline: 3px solid var(--magenta);
+    outline-offset: 3px;
+}
+
+/* =========================
+   MENU CONTENT
+========================= */
+
+#menu-content {
+    padding: 25px 0;
+    line-height: 1.6;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--gold);
+}
+
+.menu-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+.menu-item p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.price {
+    color: var(--magenta);
+    font-weight: 700;
+    font-size: 21px;
+    white-space: nowrap;
+}
+
+.flavor-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px 20px;
+    list-style: none;
+    font-size: 15px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+}
+
+.slogan {
+    position: relative;
+    font-family: 'Great Vibes', cursive;
+    font-size: 36px;
+    padding: 20px;
+    z-index: 2;
+}
+
+.bayou-sunset {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 450px;
+    object-fit: cover;
+    object-position: center bottom;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 25%
+    );
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 25%
+    );
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 25px 15px 15px;
+    }
+
+    .logo {
+        width: 230px;
+    }
+
+    .magnolia {
+        width: 110px;
+    }
+
+    .magnolia.left {
+        top: -10px;
+        left: -25px;
+    }
+
+    .magnolia.right {
+        top: -10px;
+        right: -25px;
+    }
+
+    .tagline {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    main {
+        padding: 15px 16px 25px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .menu-navigation {
+        gap: 6px;
+    }
+
+    .menu-navigation button {
+        font-size: 14px;
+        padding: 12px 5px;
+    }
+
+    .menu-item h3 {
+        font-size: 20px;
+    }
+
+    .price {
+        font-size: 18px;
+    }
+
+    .flavor-list {
+        grid-template-columns: repeat(2, 1fr);
+        font-size: 13px;
+    }
+
+    .slogan {
+        font-size: 29px;
+    }
+
+    .bayou-sunset {
+        max-height: 300px;
+    }
+}
+
+/* Continuous scrolling menu */
+
+#menu-content section {
+    scroll-margin-top: 90px;
+    padding: 30px 0;
+}
+
+.menu-navigation a {
+    flex: 1;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: var(--navy);
+    color: var(--cream);
+    border: 2px solid var(--gold);
+    border-radius: 6px;
+    padding: 13px 5px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(13px, 3.5vw, 17px);
+    font-weight: 700;
+}
+
+.menu-navigation a:hover,
+.menu-navigation a:focus-visible {
+    background: var(--magenta);
+}
+
+/* =========================
+   SNOBALL MENU
+========================= */
+
+.size-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    text-align: center;
+    padding: 25px 0;
+    border-top: 1px solid var(--gold);
+    border-bottom: 1px solid var(--gold);
+}
+
+.size-item {
+    padding: 5px;
+    border-right: 1px solid var(--gold);
+}
+
+.size-item:last-child {
+    border-right: none;
+}
+
+.size-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.size-item p {
+    font-size: 14px;
+    margin: 5px 0 10px;
+}
+
+.size-item .price {
+    font-size: 25px;
+}
+
+.section-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    text-align: center;
+    margin: 30px 0 25px;
+}
+
+.flavor-list {
+    display: block;
+    columns: 3;
+    column-gap: 25px;
+    list-style: none;
+    padding: 0;
+}
+
+.flavor-list li {
+    break-inside: avoid;
+    padding: 5px 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* ADD-ONS */
+
+.addons {
+    text-align: center;
+    margin-top: 30px;
+    padding: 25px 10px;
+    border-top: 1px solid var(--gold);
+    border-bottom: 1px solid var(--gold);
+}
+
+.addons h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--magenta);
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.addons p {
+    display: inline-block;
+    margin: 5px 10px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* MOBILE SNOBALL MENU */
+
+@media (max-width: 600px) {
+
+    .size-item h3 {
+        font-size: 15px;
+    }
+
+    .size-item p {
+        font-size: 12px;
+    }
+
+    .size-item .price {
+        font-size: 18px;
+    }
+
+    .flavor-list {
+        columns: 2;
+        column-gap: 15px;
+    }
+
+    .flavor-list li {
+        font-size: 14px;
+    }
+
+    .section-subtitle {
+        font-size: 26px;
+    }
+
+    .addons h3 {
+        font-size: 23px;
+    }
+
+    .addons p {
+        font-size: 13px;
+    }
+}
+
+/* =========================
+   LEMONADE MENU
+========================= */
+
+.drink-size {
+    text-align: center;
+    color: var(--magenta);
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+#lemonade .menu-item {
+    padding: 20px 0;
+}
+
+#lemonade .menu-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+#lemonade .menu-item p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-top: 5px;
+}
+
+#lemonade .price {
+    font-size: 24px;
+}
+
+/* MOBILE LEMONADE MENU */
+
+@media (max-width: 600px) {
+
+    #lemonade .menu-item h3 {
+        font-size: 20px;
+    }
+
+    #lemonade .menu-item p {
+        font-size: 13px;
+    }
+
+    #lemonade .price {
+        font-size: 20px;
+    }
+
+    .drink-size {
+        font-size: 16px;
+    }
+}
+
+/* =========================
+   CONCESSIONS MENU
+========================= */
+
+#concessions .menu-item {
+    align-items: center;
+    padding: 18px 0;
+}
+
+#concessions .menu-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+#concessions .price {
+    font-size: 23px;
+}
+
+#concessions .menu-item:last-child {
+    border-bottom: none;
+}
+
+/* MOBILE CONCESSIONS MENU */
+
+@media (max-width: 600px) {
+
+    #concessions .menu-item h3 {
+        font-size: 19px;
+    }
+
+    #concessions .price {
+        font-size: 19px;
+    }
+}
+
+/* =========================
+   SPECIAL EVENTS & CONTACT
+========================= */
+
+.special-events {
+    text-align: center;
+    margin-top: 35px;
+    padding: 20px 10px 40px;
+}
+
+.event-label {
+    color: var(--magenta);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.special-events h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.event-description {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.event-types {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.event-types span {
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    padding: 10px 15px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.booking-button {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--cream);
+    border: 2px solid var(--gold);
+    border-radius: 6px;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.booking-button:hover {
+    background: var(--magenta);
+}
+
+.contact-number {
+    margin-top: 15px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.social-heading {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    font-weight: 400;
+    color: var(--navy);
+}
+
+.social-handle {
+    color: var(--magenta);
+    font-size: 14px;
+    margin: 10px 0 20px;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-links a {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 5px;
+}
+
+.social-links a:hover {
+    color: var(--magenta);
+}
+
+@media (max-width: 600px) {
+
+    .special-events h2 {
+        font-size: 28px;
+    }
+
+    .event-description {
+        font-size: 16px;
+    }
+
+    .event-types {
+        gap: 8px;
+    }
+
+    .event-types span {
+        font-size: 12px;
+    }
+}
+
+/* =========================
+   ADD-ONS & EXTRAS
+========================= */
+
+.extras-panel {
+    background: #FFFCF5;
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    padding: 20px 25px;
+    margin: 30px auto;
+    max-width: 650px;
+}
+
+.extras-panel h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--magenta);
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.extra-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px dotted var(--gold);
+}
+
+.extra-row:last-child {
+    border-bottom: none;
+}
+
+.extra-row span:first-child {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.extra-row .price {
+    font-size: 18px;
+}
+
+/* =========================
+   ICE ONLY
+========================= */
+
+.ice-grid {
+    background: #FFFCF5;
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+}
+
+.ice-grid .price {
+    font-size: 21px;
+}
+
+/* =========================
+   MOBILE ADJUSTMENTS
+========================= */
+
+@media (max-width: 600px) {
+
+    .extras-panel {
+        padding: 18px 15px;
+        margin: 25px 0;
+    }
+
+    .extras-panel h3 {
+        font-size: 23px;
+    }
+
+    .extra-row span:first-child {
+        font-size: 13px;
+    }
+
+    .extra-row .price {
+        font-size: 16px;
+    }
+
+    .ice-grid .price {
+        font-size: 16px;
+    }
+
+    .menu-item > div,
+    .menu-item > h3 {
+        min-width: 0;
+        overflow-wrap: break-word;
+    }
+}
+
+/* =========================
+   DECORATIVE MENU HEADINGS
+========================= */
+
+.menu-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.menu-heading h2 {
+    margin: 0;
+    font-size: 42px;
+}
+
+.menu-illustration {
+    width: 85px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* VINTAGE DOUBLE BORDER */
+
+#menu-content section {
+    position: relative;
+    border: 4px double var(--gold);
+    padding: 30px 25px;
+    margin: 30px 0;
+    border-radius: 4px;
+    background-color: var(--cream);
+}
+
+/* DECORATIVE CORNERS */
+
+#menu-content section::before,
+#menu-content section::after {
+    content: "⚜";
+    position: absolute;
+    color: var(--magenta);
+    font-size: 20px;
+    top: 8px;
+}
+
+#menu-content section::before {
+    left: 12px;
+}
+
+#menu-content section::after {
+    right: 12px;
+}
+
+/* SOFT VINTAGE BACKGROUND */
+
+body {
+    background-image: radial-gradient(
+        ellipse at top,
+        #FFFFFF 0%,
+        var(--cream) 65%
+    );
+}
+
+/* MOBILE FINISHING TOUCHES */
+
+@media (max-width: 600px) {
+
+    .menu-heading {
+        gap: 10px;
+    }
+
+    .menu-heading h2 {
+        font-size: 32px;
+    }
+
+    .menu-illustration {
+        width: 60px;
+        height: 75px;
+    }
+
+    #menu-content section {
+        padding: 25px 12px;
+        margin: 25px 0;
+    }
+
+    #menu-content section::before,
+    #menu-content section::after {
+        font-size: 15px;
+    }
+}
+.menu-navigation a {
+    transition: background-color 0.3s ease;
+}
+
+.menu-navigation a.active {
+    background-color: var(--magenta);
+    color: var(--cream);
+}
+
+/* =========================
+   SOCIAL MEDIA ICONS
+========================= */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--cream);
+    font-size: 22px;
+    padding: 0;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    background: var(--magenta);
+    color: var(--cream);
+    transform: translateY(-4px);
+}
+
+/* =========================
+   FINAL BAYOU FOOTER
+========================= */
+
+.site-footer {
+    margin-top: 10px;
+}
+
+.bayou-scene {
+    position: relative;
+    overflow: hidden;
+}
+
+.bayou-sunset {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.footer-magnolia {
+    position: absolute;
+    bottom: -15px;
+    width: clamp(100px, 20vw, 260px);
+    height: auto;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.bottom-left {
+    left: -20px;
+}
+
+.bottom-right {
+    right: -20px;
+    transform: scaleX(-1);
+}
+
+.copyright {
+    background: var(--navy);
+    color: var(--cream);
+    border-top: 3px solid var(--gold);
+    padding: 20px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    line-height: 1.8;
+    text-align: center;
+}
